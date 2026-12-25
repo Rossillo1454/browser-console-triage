@@ -1,0 +1,17 @@
+{
+  "name": "browser-console-triage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Classify browser console errors, page exceptions, HTTP errors and network failures with bounded redacted reports and original local fixtures.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node run.mjs demo --out runs/demo"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  }
+}

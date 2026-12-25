@@ -1,0 +1,10 @@
+{
+  "name": "browser-console-triage",
+  "description": "Classify browser console errors, page exceptions, HTTP errors and network failures with bounded redacted reports and original local fixtures.",
+  "topics": [
+    "playwright",
+    "nodejs",
+    "browser-testing",
+    "web-automation"
+  ]
+}

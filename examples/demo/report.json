@@ -1,0 +1,89 @@
+{
+  "mode": "demo",
+  "summary": {
+    "pages": 1,
+    "counts": {
+      "console_error": 3,
+      "page_error": 1,
+      "request_failed": 1,
+      "http_error": 1
+    },
+    "dropped_events": 0,
+    "review_pages": 0
+  },
+  "pages": [
+    {
+      "source_url": "http://127.0.0.1:53507/fixture",
+      "status": "observed",
+      "http_status": 200,
+      "events": [
+        {
+          "kind": "console_error",
+          "message_sha256": "5f5c4045d43b68796be4d7320b5f9aa4cd2c5612e3ff987ca937959828b78fd3",
+          "message_characters": 40,
+          "argument_count": 1,
+          "location": {
+            "url": "http://127.0.0.1:53507/fixture",
+            "query_removed": false,
+            "fragment_removed": false
+          }
+        },
+        {
+          "kind": "page_error",
+          "error_name": "Error",
+          "message_sha256": "54a0c7a4600e5674b29f461ac38f65815576c3e5ef442b7dd279fc520da870a8",
+          "message_characters": 26
+        },
+        {
+          "kind": "request_failed",
+          "failure_kind": "network_failure",
+          "url": "http://127.0.0.1:53507/transport",
+          "query_removed": true,
+          "fragment_removed": false
+        },
+        {
+          "kind": "console_error",
+          "message_sha256": "6866cf86f008aa71b45ea73d518e9c561e84d37d71ae526594cdb83de55d52a6",
+          "message_characters": 48,
+          "argument_count": 0,
+          "location": {
+            "url": "http://127.0.0.1:53507/transport",
+            "query_removed": true,
+            "fragment_removed": false
+          }
+        },
+        {
+          "kind": "http_error",
+          "status": 503,
+          "url": "http://127.0.0.1:53507/http-error",
+          "query_removed": true,
+          "fragment_removed": false
+        },
+        {
+          "kind": "console_error",
+          "message_sha256": "38ae154bfd5213d25ac2b9abd4998485afaa74c53ca2e7ac6eb5d2e037dcc650",
+          "message_characters": 88,
+          "argument_count": 0,
+          "location": {
+            "url": "http://127.0.0.1:53507/http-error",
+            "query_removed": true,
+            "fragment_removed": false
+          }
+        }
+      ],
+      "dropped_events": 0,
+      "counts": {
+        "console_error": 3,
+        "page_error": 1,
+        "request_failed": 1,
+        "http_error": 1
+      }
+    }
+  ],
+  "lifecycle": {
+    "mode": "demo",
+    "browser_disconnected": true,
+    "session_stop": "not_applicable"
+  },
+  "redaction": "Raw messages, stacks, arguments, headers and bodies are omitted. URL queries/fragments/credentials are not retained; URL paths still need review."
+}
